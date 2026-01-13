@@ -1,0 +1,3 @@
+Operating systems manage concurrency using threads.
+Threads allow programs to run concurrently.
+Concurrency improves performance.
