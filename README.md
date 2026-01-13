@@ -26,7 +26,9 @@ Create a text file (e.g., sample.txt) containing the text you want to analyze.
 ### Step 2: Execute the Program
 Run the following command from the project directory:
 
+```bash
 python multithreaded_word_count.py sample.txt 3
+```
 
 Where:
 - sample.txt is the input text file
